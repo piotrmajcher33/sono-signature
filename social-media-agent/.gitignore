@@ -1,0 +1,9 @@
+# Repozytorium jest publiczne. Profile marek zawierają ID arkuszy, plików
+# i dane operacyjne klientów, więc nie trafiają do gita. Do repo idą tylko
+# szablon i opis rejestru. Pełny pakiet z profilami buduje scripts/pakuj.sh.
+skills/social-agent/marki/*.md
+!skills/social-agent/marki/_szablon.md
+!skills/social-agent/marki/README.md
+
+dist/
+.DS_Store
