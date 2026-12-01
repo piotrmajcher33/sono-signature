@@ -28,7 +28,7 @@ Marka ma własny proces grafik w skillu (Heima: copy na plansze dla Asi; Nefryt/
 
 1. Eksport każdej planszy: `get_screenshot` z `contentsOnly: true`, `maxDimension` = dłuższy bok ramki (1350 albo 1920).
 2. Wgraj adresy do Postiza (`uploadFromUrlTool`) od razu, bo adres z Figmy jest krótko ważny.
-3. Szkic posta w Postizie według `procesy/publikacja.md` (zawsze `draft`; plansze w kolejności).
+3. Szkic posta w Postizie według `procesy/publikacja.md`, po kontroli z sekcji 0 (zawsze `draft`; plansze w kolejności).
 4. W kalendarzu: link do sekcji w Figmie w kolumnie grafiki, teksty plansz w „Copy na grafikę”, w uwagach ID szkiców z Postiza.
 
 ## 5. Oznaczanie AI

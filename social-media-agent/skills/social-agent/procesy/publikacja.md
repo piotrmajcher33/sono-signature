@@ -4,6 +4,20 @@ Cel: zaakceptowane wpisy trafiają do Postiza jako szkice, Piotrek zatwierdza li
 
 To jest jedyny proces, który może coś opublikować. Każdy krok, który zmienia coś na zewnątrz, ma bramkę.
 
+## 0. Kontrola przed wrzuceniem — zawsze, także przy „publikuj od razu”
+
+Polecenie „publikuj od razu” skraca czekanie, nie kontrolę. Przed każdym wysłaniem do Postiza (szkic, plan, publikacja) przejdź listę dla każdego kanału i pokaż wynik w czacie jedną linijką na punkt. Jeden punkt nie przechodzi → nie publikujesz, mówisz co i proponujesz poprawkę.
+
+1. **Linki i adresy** — każdy adres www, @handle i „link w bio” porównaj z listą „Zatwierdzone adresy” w profilu marki. Adres spoza listy = stop. Uwaga w kalendarzu typu „sprawdzić, który adres działa” = stop, dopóki Piotrek nie rozstrzygnie.
+2. **Kontakt** — telefon, adres biura dokładnie jak w profilu.
+3. **Fakty i liczby** — każda liczba z banku faktów marki; zgodność treści posta z tekstami na grafice (te same liczby, nazwy, adresy).
+4. **Czerwone linie marki** — ceny, terminy, zakazane słowa i znaki (np. Jasmin Garden: bez cen, emoji, myślnika długiego, wykrzykników).
+5. **Uwagi w kalendarzu** — przeczytaj kolumnę uwag wiersza. Każde „do sprawdzenia”, „do potwierdzenia”, `[DO POTWIERDZENIA]` blokuje publikację.
+6. **Grafika** — liczba i kolejność plansz, format (IG wymaga mediów), brak tekstu uciętego lub wychodzącego na zdjęcie.
+7. **Kanał i konto** — właściwa integracja w Postizie (marka → konto), data i godzina (czas Warszawy → UTC).
+
+Linków nie da się otworzyć z tego środowiska — dlatego punktem odniesienia jest lista w profilu, a nie próba wejścia na stronę.
+
 ## 1. Wybór wpisów
 
 1. Marka (albo marki) i okno dat od Piotrka. Domyślnie: najbliższe 7 dni.
