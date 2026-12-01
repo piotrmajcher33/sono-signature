@@ -1,0 +1,36 @@
+# Grafika: projekt w Figmie w systemie marki
+
+Cel: gotowe plansze do posta, zrobione w pliku Figma marki, z jej istniejących układów. Agent nie wymyśla nowego stylu. Bierze sprawdzone ramki, podmienia treść i pilnuje, żeby się mieściła.
+
+Marka ma własny proces grafik w skillu (Heima: copy na plansze dla Asi; Nefryt/Topaz: teksty i brief na 03_COPY) → ten plik nie obowiązuje, prowadzi skill marki.
+
+## 1. Przygotowanie
+
+1. Profil marki, sekcja „Materiały”: plik Figma, strona z gotowymi postami, format.
+2. Teksty na plansze bierz z kolumny „Copy na grafikę” albo napisz je według skilla marki (limity znaków, zakazy). Grafika nie powtarza zdań z posta.
+3. Załaduj skill `figma-use` i zrób `create_session` dla pliku.
+
+## 2. Wybór układów
+
+1. Odczytaj stronę z postami: ramki 1080 × 1350 (feed) i 1080 × 1920 (stories).
+2. Obejrzyj kilka ramek (zrzut w małej skali) i wybierz układy pasujące do treści: zdjęcie + panel z hasłem, kolorowe tło + zdjęcie, liczba.
+3. W karuzeli każda plansza z innego układu albo koloru. Pierwsza plansza mówi, o czym jest post.
+
+## 3. Budowa
+
+1. Nowa sekcja na stronie z postami, pod najniżej położonym elementem, z odstępem. Nazwa: `RRMMDD_marka_temat` (np. `261201_jasmin_metro_przez_ulice`). Nad planszami jedna linia: data · marka · temat · format.
+2. Sklonuj wybrane ramki do sekcji (`clone()`), nazwij `01_temat`, `02_temat`…
+3. Podmień tylko teksty (hasło, dopisek, etykiety). Logo, telefon, zdjęcia i kolory zostają. Przed zmianą tekstu załaduj jego font. Uwaga: zmiana `characters` zmienia też nazwę warstwy — zapamiętaj nazwę przed zmianą.
+4. Zrzut sekcji i kontrola: tekst nie wchodzi na zdjęcie ani poza ramkę, brak sierotek („i”, „w” na końcu linii), polskie znaki się renderują. Poprawka tylko tego, co złe: mniejszy font o kilka punktów albo ręczny podział linii.
+5. Nie ruszaj cudzych sekcji i ramek.
+
+## 4. Eksport i Postiz
+
+1. Eksport każdej planszy: `get_screenshot` z `contentsOnly: true`, `maxDimension` = dłuższy bok ramki (1350 albo 1920).
+2. Wgraj adresy do Postiza (`uploadFromUrlTool`) od razu, bo adres z Figmy jest krótko ważny.
+3. Szkic posta w Postizie według `procesy/publikacja.md` (zawsze `draft`; plansze w kolejności).
+4. W kalendarzu: link do sekcji w Figmie w kolumnie grafiki, teksty plansz w „Copy na grafikę”, w uwagach ID szkiców z Postiza.
+
+## 5. Oznaczanie AI
+
+Plansze zrobione z gotowych układów i zdjęć marki to nie grafika generowana przez AI — nie zaznaczaj `made_with_ai`. Gdyby obraz był wygenerowany (np. modelem do grafik), zapytaj Piotrka, czy oznaczyć.

@@ -36,6 +36,7 @@ Marka bez profilu = najpierw `procesy/nowa-marka.md`. Pole z wartością `[DO UZ
 | „co wisi?”, „co wychodzi w tym tygodniu?”, „przegląd”, poniedziałkowe zadanie | `procesy/przeglad.md` |
 | „co wrzucamy w …?”, „zaplanuj miesiąc”, „plan na grudzień”, „dziura w kalendarzu” | `procesy/plan.md` |
 | „napisz post / rolkę / karuzelę / relację”, „teksty na grafikę”, „copy do akceptacji klienta” | `procesy/produkcja.md` |
+| „zrób grafikę”, „zaprojektuj plansze”, „karuzela do posta” | `procesy/grafika.md` |
 | „wrzuć do Postiza”, „zaplanuj publikację”, „opublikuj”, „czy poszło?” | `procesy/publikacja.md` |
 | „raport”, „podsumowanie miesiąca dla klienta”, „jak nam poszło?” | `procesy/raport.md` |
 | wklejony komentarz, wiadomość, opinia, zrzut ekranu z dyskusji, „mamy gównoburzę” | `procesy/community.md` |
@@ -86,7 +87,7 @@ Brak konektora sprawdź przez wyszukiwanie narzędzi, zanim powiesz, że go nie 
 
 ## 7. Materiały w tym skillu
 
-- `procesy/` — siedem procesów z tabeli w sekcji 2.
+- `procesy/` — osiem procesów z tabeli w sekcji 2.
 - `references/statusy.md` — wspólny model statusów i jak mapować słowniki marek.
 - `references/kanaly.md` — normy kanałów dla marek bez własnego skilla i do kontroli przed publikacją.
 - `references/jakosc.md` — końcowy filtr jakości tekstu (zasady marki mają pierwszeństwo).
