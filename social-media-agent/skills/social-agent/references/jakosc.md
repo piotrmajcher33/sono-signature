@@ -42,6 +42,10 @@ Zamiast przymiotnika: liczba albo obraz. „200 m do metra”, nie „doskonała
 - Emoji: według marki; jeśli marka nie mówi, najwyżej jedno, nigdy na początku akapitu ani jako punktor.
 - Hasztagi na końcu.
 
+## Grafika a post
+
+Tekst na grafice nie powtarza tekstu posta ani innej planszy — ani zdaniem, ani hasłem, ani liczbą. Nie ma nic nowego → plansza bez tekstu.
+
 ## Fakty
 
 - Każda liczba, nazwisko, cena, termin, cytat ma źródło w materiałach marki albo od Piotrka.

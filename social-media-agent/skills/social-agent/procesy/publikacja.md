@@ -13,7 +13,7 @@ Polecenie „publikuj od razu” skraca czekanie, nie kontrolę. Przed każdym w
 3. **Fakty i liczby** — każda liczba z banku faktów marki; zgodność treści posta z tekstami na grafice (te same liczby, nazwy, adresy).
 4. **Czerwone linie marki** — ceny, terminy, zakazane słowa i znaki (np. Jasmin Garden: bez cen, emoji, myślnika długiego, wykrzykników).
 5. **Uwagi w kalendarzu** — przeczytaj kolumnę uwag wiersza. Każde „do sprawdzenia”, „do potwierdzenia”, `[DO POTWIERDZENIA]` blokuje publikację.
-6. **Grafika** — liczba i kolejność plansz, format (IG wymaga mediów), brak tekstu uciętego lub wychodzącego na zdjęcie.
+6. **Grafika** — zero powtórzeń: żaden tekst z planszy nie występuje w copy posta ani na innej planszy (plansza bez tekstu jest w porządku); liczba i kolejność plansz, format (IG wymaga mediów), brak tekstu uciętego lub wychodzącego na zdjęcie.
 7. **Kanał i konto** — właściwa integracja w Postizie (marka → konto), data i godzina (czas Warszawy → UTC).
 
 Linków nie da się otworzyć z tego środowiska — dlatego punktem odniesienia jest lista w profilu, a nie próba wejścia na stronę.

@@ -4,10 +4,12 @@ Cel: gotowe plansze do posta, zrobione w pliku Figma marki, z jej istniejących 
 
 Marka ma własny proces grafik w skillu (Heima: copy na plansze dla Asi; Nefryt/Topaz: teksty i brief na 03_COPY) → ten plik nie obowiązuje, prowadzi skill marki.
 
+**Zasada nadrzędna (Piotrek, 1.12.2026): tekst na grafice nigdy nie powtarza tekstu posta ani innej planszy.** Żadnego zdania, hasła, liczby ani frazy, która już jest w opisie posta lub na sąsiedniej planszy (także w lekkiej parafrazie, np. „w standardzie” dwa razy). Jeśli plansza nie ma czegoś nowego do powiedzenia — zostaje bez tekstu, a layout jest czystszy (samo zdjęcie, logo, adres). Lepiej mniej tekstu niż powtórka.
+
 ## 1. Przygotowanie
 
 1. Profil marki, sekcja „Materiały”: plik Figma, strona z gotowymi postami, format.
-2. Teksty na plansze bierz z kolumny „Copy na grafikę” albo napisz je według skilla marki (limity znaków, zakazy). Grafika nie powtarza zdań z posta.
+2. Teksty na plansze bierz z kolumny „Copy na grafikę” albo napisz je według skilla marki (limity znaków, zakazy). Przed wstawieniem porównaj je słowo po słowie z copy posta na wszystkie kanały i z pozostałymi planszami; każde powtórzenie usuń.
 3. Załaduj skill `figma-use` i zrób `create_session` dla pliku.
 
 ## 2. Wybór układów
