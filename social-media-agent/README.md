@@ -1,6 +1,6 @@
 # Agent social media Heimy
 
-Jeden agent do wszystkich marek i klientów, które prowadzi Heima. Nie zastępuje skilli marek (Heima, Jasmin Garden, imoo, NFP, Nefryt/Topaz, Ciałozmienna), tylko z nich korzysta: wie, która marka ma który kalendarz, kto akceptuje, czego brakuje do publikacji, i pilnuje, żeby nic nie wyszło bez zgody.
+Jeden agent do wszystkich marek i klientów, które prowadzi Heima. Nie zastępuje skilli marek (Heima, Jasmin Garden, imoo, NFP, Polpharma, Nefryt/Topaz, Ciałozmienna), tylko z nich korzysta: wie, która marka ma który kalendarz, kto akceptuje, czego brakuje do publikacji, i pilnuje, żeby nic nie wyszło bez zgody.
 
 ## Co umie
 
