@@ -31,6 +31,11 @@ Marka ma własny proces grafik w skillu (Heima: copy na plansze dla Asi; Nefryt/
 3. Szkic posta w Postizie według `procesy/publikacja.md`, po kontroli z sekcji 0 (zawsze `draft`; plansze w kolejności).
 4. W kalendarzu: link do sekcji w Figmie w kolumnie grafiki, teksty plansz w „Copy na grafikę”, w uwagach ID szkiców z Postiza.
 
+## 4a. Zdjęcia od Piotrka i karuzela seamless
+
+- Zdjęcia wklejone w rozmowie wgrywasz do Figmy przez `upload_assets` z `nodeIds` (prostokąty z wypełnieniem obrazem w układzie). Wymaga dostępu sieci do `mcp.figma.com` (dodane do środowiska 1.12.2026).
+- Seamless: jedna szeroka ramka (n × 1080 na 1350) z elementami przechodzącymi przez granice plansz (zdjęcie, koło, pasek). Do eksportu robisz n ramek 1080 × 1350 z przycięciem (`clipsContent`), w każdej klon panoramy przesunięty o −1080 × i. Każdą granicę powinien przecinać co najmniej jeden element.
+
 ## 5. Oznaczanie AI
 
 Plansze zrobione z gotowych układów i zdjęć marki to nie grafika generowana przez AI — nie zaznaczaj `made_with_ai`. Gdyby obraz był wygenerowany (np. modelem do grafik), zapytaj Piotrka, czy oznaczyć.
