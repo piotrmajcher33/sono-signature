@@ -62,6 +62,14 @@ ODPADŁY
 4. **Bramka.** Pytanie wprost: „Planuję te N wpisów w Postizie?”. Tylko wyraźne „tak” do tej listy uruchamia planowanie. Piotrek może zatwierdzić część (np. „tylko 1 i 3”).
 5. Po zgodzie: `postiz posts:status <id> --status schedule` dla zatwierdzonych. Reszta zostaje szkicami.
 
+## 4a. Relacje (Instagram Stories, Facebook Stories)
+
+- W Postizie ustawienie `post_type: "story"`. Jedna relacja = jeden plik (obraz albo wideo 9:16, 1080 × 1920). Seria relacji = kilka osobnych wpisów, odstęp 1–2 min, w kolejności.
+- Przez API nie da się dodać naklejek: linku, ankiety, pytania, oznaczeń, muzyki. Cała treść musi być na grafice. Relacja z naklejką linku → Postiz przygotowuje plik, a naklejkę dokłada ręcznie osoba publikująca (zaznacz to w paczce).
+- Podpis (`content`) w relacji nie jest widoczny dla odbiorców — tekst idzie na planszę.
+- Grafiki relacji robisz w Figmie z ramek 1080 × 1920 marki (`procesy/grafika.md`). Na planszy zostaw wolne ok. 250 px u góry i u dołu (pasek nazwy konta i pole odpowiedzi).
+- Kontrola z sekcji 0 obowiązuje tak samo.
+
 ## 5. Zapis i weryfikacja
 
 **Po zaplanowaniu:** w kalendarzu status → `ZAPLANOWANE` w słowniku marki, a jeśli słownik go nie ma, wpis w uwagach: `Postiz: zaplanowane dd.mm hh:mm, id …`. Id posta zawsze w uwagach, bo po nim weryfikujesz.
