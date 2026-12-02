@@ -48,6 +48,12 @@ Agent widzi w Figmie tylko czcionki Google. Teksty w kroju marki (np. Guyot Head
 4. Pod każdą planszą notatka „STYLE NA TEJ PLANSZY” (tekst → styl), nad sekcją instrukcja jednorazowej podmiany kroju.
 5. Eksport do publikacji dopiero po podmianie kroju przez graficzkę (inaczej wyjdzie krój zastępczy).
 
+**Ważne (sprawdzone 2.12.2026):** istniejący styl tekstowy w kroju marki DA SIĘ przypisać nowemu tekstowi (`setTextStyleIdAsync` / `setRangeTextStyleIdAsync`), mimo że agent nie ma kroju: twórz tekst w Inter, wstaw do ramki, ustaw szerokość, a styl przypisz na końcu. Nie da się natomiast zmienić treści istniejącego tekstu w tym kroju ani utworzyć nowego stylu w tym kroju. Dlatego:
+- marka ma style w swoim kroju (Heima: NAGŁÓWEK 01, PODTYTUŁ 01, PODSTYTUŁ 02 LIGHT, TEXT 35 REGULAR, TEXT SMALL 25 REGULAR, STOPKA 01…) → używaj ich wprost, bez stylów zastępczych;
+- marka nie ma stylów → style zastępcze (punkt 1); po podmianie kroju przez graficzkę używaj ich wprost;
+- poprawka treści w istniejącym tekście w kroju marki = nowy tekst z tym samym stylem w miejscu starego (stary ukryj).
+- Podgląd agenta pokazuje taki tekst źle (brak kroju, zła wysokość) — oceniaj po danych warstwy (styl, rozmiar), nie po zrzucie; w Figmie graficzki tekst przelicza się sam.
+
 ## 5. Oznaczanie AI
 
 Plansze zrobione z gotowych układów i zdjęć marki to nie grafika generowana przez AI — nie zaznaczaj `made_with_ai`. Gdyby obraz był wygenerowany (np. modelem do grafik), zapytaj Piotrka, czy oznaczyć.
