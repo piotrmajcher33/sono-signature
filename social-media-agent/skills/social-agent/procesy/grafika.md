@@ -38,6 +38,16 @@ Marka ma własny proces grafik w skillu (Heima: copy na plansze dla Asi; Nefryt/
 - Zdjęcia wklejone w rozmowie wgrywasz do Figmy przez `upload_assets` z `nodeIds` (prostokąty z wypełnieniem obrazem w układzie). Wymaga dostępu sieci do `mcp.figma.com` (dodane do środowiska 1.12.2026).
 - Seamless: jedna szeroka ramka (n × 1080 na 1350) z elementami przechodzącymi przez granice plansz (zdjęcie, koło, pasek). Do eksportu robisz n ramek 1080 × 1350 z przycięciem (`clipsContent`), w każdej klon panoramy przesunięty o −1080 × i. Każdą granicę powinien przecinać co najmniej jeden element.
 
+## 4b. Czcionki marki spoza Google (obejście bez planu Organization)
+
+Agent widzi w Figmie tylko czcionki Google. Teksty w kroju marki (np. Guyot Headline w Ciałozmiennej, PP Radio Grotesk w Heimie) można sklonować, ale nie edytować. Wtedy:
+
+1. W pliku marki są style tekstowe `STORY / …` (oraz kolejne zestawy, np. `POST / …`): nazwa = rola tekstu (H1, H1 kursywa, H2, Lead, Liczba, Tekst, Lista, Podpis). Style w kroju marki stoją na kroju zastępczym z Google (Playfair Display) i mają w opisie „ZAMIEŃ KRÓJ NA: …”. Graficzka zmienia krój raz w stylu — wszystkie teksty przeskakują. Style w krojach Google są od razu finalne.
+2. Agent nie przykleja tekstów z 4:5. Ukrywa oryginalne teksty w warstwie „treść”, a nowe układa pod format (większe hasła, łamanie pod 9:16, pasy 250 px u góry i u dołu wolne).
+3. Każdy tekst dostaje styl (zakresami, jeśli w jednym tekście jest akcent kursywą) i nazwę warstwy `[styl] początek tekstu`.
+4. Pod każdą planszą notatka „STYLE NA TEJ PLANSZY” (tekst → styl), nad sekcją instrukcja jednorazowej podmiany kroju.
+5. Eksport do publikacji dopiero po podmianie kroju przez graficzkę (inaczej wyjdzie krój zastępczy).
+
 ## 5. Oznaczanie AI
 
 Plansze zrobione z gotowych układów i zdjęć marki to nie grafika generowana przez AI — nie zaznaczaj `made_with_ai`. Gdyby obraz był wygenerowany (np. modelem do grafik), zapytaj Piotrka, czy oznaczyć.
