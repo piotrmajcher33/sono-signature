@@ -1,8 +1,10 @@
 #!/usr/bin/env bash
 # Buduje dwie paczki w dist/:
-#   heima-social-agent.plugin — wtyczka do Cowork / Claude Code (agent + skill + profile marek)
+#   heima-social-agent.plugin — wtyczka do Cowork / Claude Code (agent + skill)
 #   social-agent.zip          — sam skill do wgrania w claude.ai (Ustawienia → Możliwości → Skille)
-# Profile marek z katalogu marki/ trafiają do paczek, choć nie ma ich w gicie.
+# Profile marek NIE trafiają do paczek: żyją na Dysku Google (folder
+# „Agent social media – profile marek”) i agent czyta je stamtąd. Do paczek
+# idzie tylko szablon i README z katalogu marki/.
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
@@ -14,15 +16,16 @@ trap 'rm -rf "$TMP"' EXIT
 mkdir -p "$DIST"
 rm -f "$DIST/$NAME.plugin" "$DIST/social-agent.zip"
 
-profile_count=$(find "$ROOT/skills/social-agent/marki" -maxdepth 1 -name '*.md' ! -name '_*' ! -name 'README.md' | wc -l)
-if [ "$profile_count" -eq 0 ]; then
-  echo "Uwaga: brak profili marek w skills/social-agent/marki/ — paczka będzie zawierać tylko szablon." >&2
-fi
+EXCL=()
+for f in "$ROOT"/skills/social-agent/marki/*.md; do
+  b="$(basename "$f")"
+  case "$b" in _szablon.md|README.md) ;; *) EXCL+=("-x" "skills/social-agent/marki/$b" "-x" "social-agent/marki/$b");; esac
+done
 
-(cd "$ROOT" && zip -qr "$TMP/$NAME.plugin" .claude-plugin agents skills README.md -x '*.DS_Store')
-(cd "$ROOT/skills" && zip -qr "$TMP/social-agent.zip" social-agent -x '*.DS_Store')
+(cd "$ROOT" && zip -qr "$TMP/$NAME.plugin" .claude-plugin agents skills README.md -x '*.DS_Store' "${EXCL[@]}")
+(cd "$ROOT/skills" && zip -qr "$TMP/social-agent.zip" social-agent -x '*.DS_Store' "${EXCL[@]}")
 
 cp "$TMP/$NAME.plugin" "$TMP/social-agent.zip" "$DIST/"
 echo "Gotowe:"
-echo "  $DIST/$NAME.plugin ($profile_count profili marek)"
+echo "  $DIST/$NAME.plugin (bez profili marek — są na Dysku)"
 echo "  $DIST/social-agent.zip"

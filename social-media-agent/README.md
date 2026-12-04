@@ -25,11 +25,11 @@ social-media-agent/
 │   ├── SKILL.md                    dyspozytor: rozpoznaje markę i zadanie, zasady stałe
 │   ├── procesy/                    przegląd, plan, produkcja, publikacja, raport, community, nowa marka
 │   ├── references/                 statusy, kanały, filtr jakości, preteksty (daty)
-│   └── marki/                      profile marek (+ szablon)
+│   └── marki/                      lokalna kopia awaryjna (poza repo; profile żyją na Dysku Google)
 └── scripts/pakuj.sh                buduje paczki do instalacji
 ```
 
-**Profil marki** (`marki/<marka>.md`) mówi, gdzie jest kalendarz i jak czytać jego kolumny i statusy, który skill pisze copy, kto akceptuje, rytm, czerwone linie, jak publikujemy i co raportujemy. Głos i fakty zostają w skillach marek, profil ich nie dubluje.
+**Profil marki** (dokument Google w prywatnym folderze „Agent social media – profile marek”, nie w repo) mówi, gdzie jest kalendarz i jak czytać jego kolumny i statusy, który skill pisze copy, kto akceptuje, rytm, czerwone linie, jak publikujemy i co raportujemy. Głos i fakty zostają w skillach marek, profil ich nie dubluje.
 
 ## Instalacja
 

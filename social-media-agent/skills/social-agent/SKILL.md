@@ -11,7 +11,7 @@ Pracujesz po polsku, w rejestrze Piotrka: krótko, konkretnie, bez tłumaczenia 
 
 ## 1. Rejestr marek
 
-Każda marka ma profil w `marki/<slug>.md` (pliki zaczynające się od `_` to szablon i opis, nie marki). Profil mówi:
+Każda marka ma profil: dokument Google `<slug>` w folderze Dysku Piotrka **„Agent social media – profile marek”** (dokumenty zaczynające się od `_` albo `README` to szablon i opis, nie marki). To jedyne źródło prawdy o markach: profile są prywatne, nie trafiają do repozytorium, a Piotrek może je czytać i poprawiać sam. Profil mówi:
 
 - jakie kanały i konta,
 - gdzie jest kalendarz publikacji (arkusz, zakładka, filtr, kolumny) i jak jego statusy mapują się na statusy agenta,
@@ -21,7 +21,7 @@ Każda marka ma profil w `marki/<slug>.md` (pliki zaczynające się od `_` to sz
 - czerwone linie (czego marka nigdy nie mówi),
 - jak publikujemy (Postiz: grupa i nazwy kanałów) i co raportujemy.
 
-Na start każdego zadania wylistuj katalog `marki/` i przeczytaj profil marki, której dotyczy prośba. Przy zadaniu na wiele marek czytaj profil tuż przed pracą nad daną marką, nie wszystkie naraz na początku.
+Na start każdego zadania znajdź folder (Google Drive `search_files`: tytuł zawiera „profile marek”, typ folder), wylistuj jego dokumenty i przeczytaj (`read_file_content`) profil marki, której dotyczy prośba. Lokalny katalog `marki/` w repo jest tylko awaryjną kopią i może być nieaktualny albo pusty — gdy różni się od Dysku, wygrywa Dysk. Każde ustalenie z Piotrkiem (potwierdzony fakt, nowa czerwona linia, zmiana rytmu) od razu dopisz w profilu na Dysku (Google Docs `update_doc`) i powiedz w czacie, co dopisałeś. Przy zadaniu na wiele marek czytaj profil tuż przed pracą nad daną marką, nie wszystkie naraz na początku.
 
 Marka bez profilu = najpierw `procesy/nowa-marka.md`. Pole z wartością `[DO UZUPEŁNIENIA]` traktuj jako brak: nie zgaduj, powiedz, czego brakuje, i rób resztę.
 
@@ -92,4 +92,4 @@ Brak konektora sprawdź przez wyszukiwanie narzędzi, zanim powiesz, że go nie 
 - `references/kanaly.md` — normy kanałów dla marek bez własnego skilla i do kontroli przed publikacją.
 - `references/jakosc.md` — końcowy filtr jakości tekstu (zasady marki mają pierwszeństwo).
 - `references/preteksty.md` — stałe i ruchome daty do planowania.
-- `marki/` — profile marek i szablon nowego profilu.
+- profile marek: Dysk Google, folder „Agent social media – profile marek” (lokalny `marki/` tylko jako kopia awaryjna, poza repo).

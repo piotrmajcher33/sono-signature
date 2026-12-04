@@ -5,7 +5,7 @@ Cel: w dwie minuty Piotrek wie, co jest po terminie, co wychodzi w tym tygodniu 
 ## 1. Przygotowanie
 
 1. Weź dzisiejszą datę z narzędzia (Europe/Warsaw). Okna: **po terminie** (przed dziś), **ten tydzień** (dziś + 7 dni), **horyzont** (dziś + 14 dni).
-2. Wylistuj `marki/`, wybierz aktywne profile (albo te, o które prosi Piotrek).
+2. Wylistuj profile w folderze Dysku „Agent social media – profile marek”, wybierz aktywne (albo te, o które prosi Piotrek).
 
 ## 2. Dla każdej marki, po kolei
 

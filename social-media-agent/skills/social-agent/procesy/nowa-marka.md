@@ -17,7 +17,7 @@ Najpierw weź, co się da, bez pytania: materiały, które Piotrek wkleił, Driv
 
 ## 2. Profil
 
-Skopiuj `marki/_szablon.md` do `marki/<slug>.md` (slug: małe litery, myślniki, bez polskich znaków). Wypełnij tym, co wiesz. Każda niewiadoma: `[DO UZUPEŁNIENIA]`. Nie zgadujesz ID arkuszy, adresów, osób.
+Utwórz w folderze Dysku „Agent social media – profile marek” nowy dokument Google `<slug>` na podstawie dokumentu `_szablon` (slug: małe litery, myślniki, bez polskich znaków). Wypełnij tym, co wiesz. Każda niewiadoma: `[DO UZUPEŁNIENIA]`. Nie zgadujesz ID arkuszy, adresów, osób.
 
 Mapa statusów: przeczytaj listę wyboru w kolumnie statusu arkusza (albo zakładkę z listami) i przypisz każdą wartość do statusu agenta według `references/statusy.md`.
 
@@ -53,8 +53,7 @@ Po powstaniu skilla wpisz jego nazwę w `skill_glosu` profilu. Do tego czasu mar
 
 ## 6. Zapis profilu
 
-- Claude Code z lokalną kopią wtyczki: zapisz plik w `marki/` i powiedz, że trzeba przebudować paczkę (`scripts/pakuj.sh`), żeby trafił do Cowork / claude.ai.
-- Cowork / claude.ai (pliki wtyczki tylko do odczytu): oddaj gotowy plik profilu przez udostępnienie pliku i napisz jednym zdaniem, jak go dołożyć (podmiana w katalogu `marki/` i ponowne spakowanie, albo poproś o to sesję Claude Code z repozytorium).
+Profil żyje tylko na Dysku (folder „Agent social media – profile marek”), w każdym środowisku tak samo: Claude Code, Cowork, claude.ai. Nie zapisuj profili w repozytorium — jest publiczne.
 
 Na koniec pokaż w czacie: co jest w profilu, listę `[DO UZUPEŁNIENIA]` i pierwszy krok (zwykle: plan pierwszego miesiąca).
 
