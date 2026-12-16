@@ -1,0 +1,9 @@
+{
+  "name": "heima-social-agent",
+  "version": "0.1.0",
+  "description": "Agent social media dla marek i klientów prowadzonych przez Heimę: przegląd „co wisi” we wszystkich kalendarzach, plan miesiąca, produkcja copy przez skille marek, publikacja przez Postiz z akceptacją, raporty, odpowiedzi na komentarze i wdrażanie nowych marek.",
+  "author": {
+    "name": "Heima PR"
+  },
+  "keywords": ["social media", "agencja", "kalendarz publikacji", "postiz", "copywriting"]
+}
